@@ -40,14 +40,14 @@ classifiers = [
 ]
 # dynamic = [ "version" ]
 dependencies = [
-  "fastapi>=0.115.6,<0.166",
+  "fastapi>=0.115.6,<0.169",
   "gitpython>=3.1.47,<4",
   "jinja2>=3.1.5,<4",
   "pydantic>=2.10.5,<3",
   "pygal>=3.0.5,<4",
   "pytokei==1.0.1",
   "timeout-decorator>=0.5,<0.6",
-  "uvicorn>=0.34,<0.55",
+  "uvicorn>=0.34,<0.59",
 ]
 urls.Documentation = "https://egpl.dev/locloc/"
 urls.Homepage = "https://locloc.egpl.dev"
